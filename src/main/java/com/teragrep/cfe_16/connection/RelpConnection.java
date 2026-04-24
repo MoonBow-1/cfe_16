@@ -45,7 +45,7 @@
  */
 package com.teragrep.cfe_16.connection;
 
-import com.cloudbees.syslog.SyslogMessage;
+import com.teragrep.rlo_14.SyslogMessage;
 import com.teragrep.rlp_01.RelpBatch;
 import jakarta.annotation.PostConstruct;
 import java.io.Closeable;
