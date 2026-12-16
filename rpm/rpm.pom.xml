@@ -72,7 +72,7 @@
           <name>${project.groupId}-${project.artifactId}</name>
           <version>${project.version}</version>
           <release>${env.GITHUB_RUN_NUMBER}</release>
-          <license>Proprietary</license>
+          <license>AGPL-3.0-or-later</license>
           <distribution>Fail-Safe Log Management Suite</distribution>
           <vendor>https://fail-safe.net/</vendor>
           <packager>Fail-Safe &lt;servicedesk@fail-safe.net&gt;</packager>
