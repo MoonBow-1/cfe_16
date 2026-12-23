@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe_16.bo.XForwardedHost" name="com.teragrep.cfe_16.bo.XForwardedHost">
+<area shape="rect" id="Node000001" title=" " alt="" coords="132,48,418,76"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedHostImpl.html" title=" " alt="" coords="466,5,722,50"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="423,44,468,41,463,42,424,49"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedHostStub.html" title=" " alt="" coords="466,75,722,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="423,76,468,83,463,83,423,81"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,48,84,76"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,60,134,61,129,63,100,65"/>
+</map>

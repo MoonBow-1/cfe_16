@@ -1,0 +1,11 @@
+<map id="com.teragrep.cfe_16.event.time.HECTime" name="com.teragrep.cfe_16.event.time.HECTime">
+<area shape="rect" id="Node000001" title=" " alt="" coords="132,75,366,119"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImpl.html" title=" " alt="" coords="414,5,648,50"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="357,68,440,50,435,51,358,73"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImplWithFallback.html" title=" " alt="" coords="414,75,648,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="381,94,416,97,411,97,382,100"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeStub.html" title=" " alt="" coords="414,144,648,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="358,121,440,143,435,143,357,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,83,84,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,94,133,96,129,98,100,100"/>
+</map>

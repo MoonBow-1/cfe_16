@@ -1,0 +1,41 @@
+<map id="com.teragrep.cfe_16.service.HECServiceImpl" name="com.teragrep.cfe_16.service.HECServiceImpl">
+<area shape="rect" id="Node000001" title="Implementation of the REST Service back end." alt="" coords="1043,225,1253,270"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1service_1_1HECService.html" title="An interface that specified the REST back end API." alt="" coords="599,6,809,51"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="824,22,873,27,924,36,974,51,1020,73,1062,106,1096,147,1122,189,1139,225,1134,223,1117,191,1091,150,1058,110,1017,77,972,56,923,41,873,32,825,28"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1Acknowledgements.html" title=" " alt="" coords="560,144,848,172"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="863,169,941,180,1019,197,1097,224,1091,224,1018,202,940,186,863,174"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="235,5,317,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="331,33,420,62,481,80,507,90,538,108,550,120,562,130,590,143,585,144,559,135,546,124,535,112,504,95,479,85,419,67,332,38"/>
+<area shape="rect" id="Node000007" href="$classcom_1_1teragrep_1_1cfe__16_1_1SessionManager.html" title=" " alt="" coords="599,76,809,120"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="331,8,378,5,431,6,486,14,538,33,546,40,551,47,555,55,562,61,602,80,596,81,559,65,551,58,546,50,542,43,535,38,484,20,431,11,379,10,334,13"/>
+<area shape="rect" id="Node000005" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1LifeCycle.html" title="An interface that own resources like threads for doing graceful shutdown." alt="" coords="184,77,368,122"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="347,125,395,140,444,151,502,158,562,162,557,164,501,163,443,156,393,145,348,130"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="383,96,601,97,597,100,384,101"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe__16_1_1config_1_1Configuration.html" title="A Spring&#45;utilizing class for getting configuration data." alt="" coords="175,178,377,223"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="392,210,444,214,492,221,512,222,535,214,543,207,546,199,550,190,559,181,584,171,580,174,562,185,555,193,551,201,547,210,538,218,512,227,491,227,443,219,393,215"/>
+<area shape="poly" id="edge9_Node000007_Node000006" title=" " alt="" coords="386,172,610,119,606,122,388,177"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="824,97,922,111,972,123,1020,141,1052,158,1081,180,1129,225,1123,224,1078,184,1049,163,1018,146,970,128,921,116,825,103"/>
+<area shape="rect" id="Node000008" href="$classcom_1_1teragrep_1_1cfe__16_1_1TokenManager.html" title=" " alt="" coords="606,196,802,240"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="818,223,1045,240,1039,241,818,228"/>
+<area shape="rect" id="Node000009" href="$classcom_1_1teragrep_1_1cfe__16_1_1connection_1_1RelpConnection.html" title=" " alt="" coords="587,313,821,358"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="834,307,1045,267,1040,269,835,312"/>
+<area shape="poly" id="edge13_Node000009_Node000009" title=" " alt="" coords="667,295,681,289,704,286,725,288,739,294,746,303,745,314,740,311,741,304,736,298,724,293,704,291,682,294,669,300"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="234,321,319,349"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="334,333,589,334,584,337,335,338"/>
+<area shape="rect" id="Node000011" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedForStub.html" title=" " alt="" coords="576,382,832,427"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="847,380,933,360,1018,330,1072,300,1116,271,1121,269,1075,305,1020,335,934,365,848,386"/>
+<area shape="rect" id="Node000012" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedFor.html" title=" " alt="" coords="138,403,414,430"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="430,410,578,407,573,409,431,415"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="5,460,84,488"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="97,456,107,453,207,429,204,433,108,458,100,460"/>
+<area shape="rect" id="Node000015" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedHost.html" title=" " alt="" coords="133,460,419,488"/>
+<area shape="poly" id="edge19_Node000015_Node000013" title=" " alt="" coords="98,471,135,473,130,475,100,476"/>
+<area shape="rect" id="Node000017" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedProto.html" title=" " alt="" coords="148,514,404,559"/>
+<area shape="poly" id="edge22_Node000017_Node000013" title=" " alt="" coords="98,487,134,497,189,513,184,514,132,502,99,492"/>
+<area shape="rect" id="Node000014" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedHostStub.html" title=" " alt="" coords="576,452,832,496"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="847,461,935,441,977,425,1017,405,1056,374,1088,337,1114,300,1133,271,1137,268,1119,303,1093,340,1059,378,1020,409,979,430,936,446,848,467"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="434,471,578,473,573,474,435,476"/>
+<area shape="rect" id="Node000016" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedProtoStub.html" title=" " alt="" coords="576,521,832,566"/>
+<area shape="poly" id="edge20_Node000001_Node000016" title=" " alt="" coords="848,543,892,537,936,526,978,510,1017,487,1044,464,1066,437,1102,376,1126,316,1140,272,1144,268,1131,318,1107,378,1071,440,1047,468,1020,492,981,515,937,531,893,542,848,548"/>
+<area shape="poly" id="edge21_Node000016_Node000017" title=" " alt="" coords="419,536,578,541,573,541,419,541"/>
+</map>

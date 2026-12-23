@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe_16.event.time.candidates.PeriodSuffixCandidate" name="com.teragrep.cfe_16.event.time.candidates.PeriodSuffixCandidate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="604,40,914,85"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1HECTimestampCandidate.html" title="Checks if the given timestamp string matches the format expected by the HECTimestampCandidate object." alt="" coords="133,5,442,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="457,37,607,51,601,51,457,43"/>
+<area shape="rect" id="Node000003" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1Instantiable.html" title="Provides an Instant if applicable." alt="" coords="170,75,405,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="420,87,580,77,601,78,607,77,581,82,421,93"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,83,84,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,94,172,96,167,98,99,100"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe_16.event.time.Instantiable" name="com.teragrep.cfe_16.event.time.Instantiable">
+<area shape="rect" id="Node000001" title="Provides an Instant if applicable." alt="" coords="132,40,366,85"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1InstantiableImpl.html" title=" " alt="" coords="414,5,648,50"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="381,43,416,42,411,43,382,49"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1InstantiableStub.html" title=" " alt="" coords="414,75,648,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="382,76,416,83,411,83,381,81"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,48,84,76"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,60,134,61,129,63,100,65"/>
+</map>

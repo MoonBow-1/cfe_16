@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe_16.event.EventMessage" name="com.teragrep.cfe_16.event.EventMessage">
+<area shape="rect" id="Node000001" title="Interface for objects that work with the Event (message)." alt="" coords="132,40,332,85"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1EventMessageImpl.html" title=" " alt="" coords="380,5,580,50"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="347,44,382,41,377,42,348,49"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1EventMessageStub.html" title=" " alt="" coords="380,75,580,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="348,76,382,83,377,83,347,81"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,48,84,76"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,60,134,61,129,63,100,65"/>
+</map>
