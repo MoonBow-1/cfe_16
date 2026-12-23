@@ -45,7 +45,7 @@
  */
 package com.teragrep.cfe_16.event.time;
 
-import com.teragrep.cfe_16.Stubable;
+import com.teragrep.stb_01.Stubable;
 
 public interface HECTime extends Stubable {
 

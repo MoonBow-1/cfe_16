@@ -45,7 +45,7 @@
  */
 package com.teragrep.cfe_16.event;
 
-import com.teragrep.cfe_16.Stubable;
+import com.teragrep.stb_01.Stubable;
 
 /**
  * Interface for objects that work with the Event (message)
