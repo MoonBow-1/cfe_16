@@ -1,5 +1,23 @@
 <map id="src/main/java/com/teragrep/cfe_16/bo/HECRecordImpl.java" name="src/main/java/com/teragrep/cfe_16/bo/HECRecordImpl.java">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,232,45"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="18,93,219,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,46,121,79,116,79,116,46"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1076,5,1301,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,206,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1072,33,700,56,463,74,222,100,221,95,463,69,700,50,1078,32"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="230,98,464,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1072,38,808,64,480,100,479,95,807,59,1078,37"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="488,106,691,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1078,44,703,101,673,106,672,101,702,95,1073,44"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="715,106,944,134"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1105,50,897,105,896,100,1100,51"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="968,106,1179,134"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1164,49,1103,99,1101,94,1158,51"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="1203,98,1402,143"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1216,48,1266,89,1261,88,1214,53"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1426,106,1558,134"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1261,48,1436,102,1431,101,1261,53"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1582,106,1709,134"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1302,44,1432,67,1571,95,1590,102,1584,102,1570,101,1431,72,1301,49"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1734,106,1856,134"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1301,36,1499,58,1611,75,1722,95,1742,102,1736,102,1721,101,1610,80,1498,64,1301,41"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1880,106,2049,134"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1301,34,1561,56,1715,74,1869,95,1897,103,1892,103,1868,101,1715,79,1561,62,1301,39"/>
 </map>

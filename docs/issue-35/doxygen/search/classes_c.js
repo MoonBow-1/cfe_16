@@ -1,12 +1,16 @@
 var searchData=
 [
-  ['xforwardedfor_0',['XForwardedFor',['../interfacecom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedFor.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedforimpl_1',['XForwardedForImpl',['../classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedForImpl.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedforstub_2',['XForwardedForStub',['../classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedForStub.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedhost_3',['XForwardedHost',['../interfacecom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedHost.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedhostimpl_4',['XForwardedHostImpl',['../classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedHostImpl.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedhoststub_5',['XForwardedHostStub',['../classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedHostStub.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedproto_6',['XForwardedProto',['../interfacecom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedProto.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedprotoimpl_7',['XForwardedProtoImpl',['../classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedProtoImpl.html',1,'com::teragrep::cfe_16::bo']]],
-  ['xforwardedprotostub_8',['XForwardedProtoStub',['../classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1XForwardedProtoStub.html',1,'com::teragrep::cfe_16::bo']]]
+  ['secondsprecisioncandidate_0',['SecondsPrecisionCandidate',['../classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1SecondsPrecisionCandidate.html',1,'com::teragrep::cfe_16::event::time::candidates']]],
+  ['secondsprecisioncandidatetest_1',['SecondsPrecisionCandidateTest',['../classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1SecondsPrecisionCandidateTest.html',1,'com::teragrep::cfe_16::event::time::candidates']]],
+  ['sendmultipleeventsit_2',['SendMultipleEventsIT',['../classcom_1_1teragrep_1_1cfe__16_1_1it_1_1SendMultipleEventsIT.html',1,'com::teragrep::cfe_16::it']]],
+  ['sendsingleeventit_3',['SendSingleEventIT',['../classcom_1_1teragrep_1_1cfe__16_1_1it_1_1SendSingleEventIT.html',1,'com::teragrep::cfe_16::it']]],
+  ['serverisbusyexception_4',['ServerIsBusyException',['../classcom_1_1teragrep_1_1cfe__16_1_1exceptionhandling_1_1ServerIsBusyException.html',1,'com::teragrep::cfe_16::exceptionhandling']]],
+  ['serviceandhecbatchit_5',['ServiceAndHECBatchIT',['../classcom_1_1teragrep_1_1cfe__16_1_1it_1_1ServiceAndHECBatchIT.html',1,'com::teragrep::cfe_16::it']]],
+  ['session_6',['Session',['../classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1Session.html',1,'com::teragrep::cfe_16::bo']]],
+  ['sessionmanager_7',['SessionManager',['../classcom_1_1teragrep_1_1cfe__16_1_1SessionManager.html',1,'com::teragrep::cfe_16']]],
+  ['sessionmanagertests_8',['SessionManagerTests',['../classcom_1_1teragrep_1_1cfe__16_1_1SessionManagerTests.html',1,'com::teragrep::cfe_16']]],
+  ['sessionnotfoundexception_9',['SessionNotFoundException',['../classcom_1_1teragrep_1_1cfe__16_1_1exceptionhandling_1_1SessionNotFoundException.html',1,'com::teragrep::cfe_16::exceptionhandling']]],
+  ['state_10',['State',['../classcom_1_1teragrep_1_1cfe__16_1_1Acknowledgements_1_1State.html',1,'com::teragrep::cfe_16::Acknowledgements']]],
+  ['stubable_11',['Stubable',['../interfacecom_1_1teragrep_1_1cfe__16_1_1Stubable.html',1,'com::teragrep::cfe_16']]],
+  ['syslogbatch_12',['SyslogBatch',['../classcom_1_1teragrep_1_1cfe__16_1_1SyslogBatch.html',1,'com::teragrep::cfe_16']]]
 ];

@@ -1,0 +1,13 @@
+<map id="com.teragrep.cfe_16.event.time.HECTimeImpl.toEpochMilli" name="com.teragrep.cfe_16.event.time.HECTimeImpl.toEpochMilli">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,78,240,123"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1Stubable.html#a8e854db1814eeb807cd9049776c33923" title=" " alt="" coords="288,5,548,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,75,287,49,344,36,339,38,288,54,198,80"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImpl.html#aa155bbee5b6041f5d4d7e447c8f00833" title=" " alt="" coords="596,78,830,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="240,94,288,93,548,93,583,96,578,96,548,98,288,98,241,99"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImpl.html#a593fbce5659c0671b0a208858f41d6af" title=" " alt="" coords="301,108,535,152"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="240,109,288,116,283,117,240,115"/>
+<area shape="rect" id="Node000005" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1Instantiable.html#ac54afd86f6d0bb702f9f69860e0082da" title=" " alt="" coords="301,177,535,222"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="179,121,289,162,314,172,309,172,287,167,178,126"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="658,76,656,68,665,59,684,53,713,52,744,54,765,63,760,63,743,59,713,57,685,59,668,64,661,70,662,79"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="535,116,583,113,578,114,536,121"/>
+</map>
