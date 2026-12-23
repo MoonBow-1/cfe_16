@@ -1,0 +1,17 @@
+<map id="com.teragrep.cfe_16.event.time.candidates.HECTimestampCandidate" name="com.teragrep.cfe_16.event.time.candidates.HECTimestampCandidate">
+<area shape="rect" id="Node000001" title="Checks if the given timestamp string matches the format expected by the HECTimestampCandidate object." alt="" coords="5,213,315,258"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1DecimalCandidate.html" title=" " alt="" coords="363,5,672,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,200,262,129,310,91,361,60,393,49,389,52,364,65,313,96,266,133,192,204"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1HECTimestampCandidateImpl.html" title=" " alt="" coords="363,75,672,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,203,281,165,362,129,402,119,398,121,364,134,283,170,213,207"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1MicrosPrecisionCandidate.html" title=" " alt="" coords="363,144,672,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="293,207,401,188,396,191,295,212"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1MillisPrecisionCandidate.html" title=" " alt="" coords="363,213,672,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="329,233,365,235,360,237,331,238"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1NanosPrecisionCandidate.html" title=" " alt="" coords="363,283,672,327"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="293,259,401,281,396,283,294,264"/>
+<area shape="rect" id="Node000007" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1PeriodSuffixCandidate.html" title=" " alt="" coords="363,352,672,397"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="212,263,283,302,364,337,403,351,397,352,362,342,281,307,211,269"/>
+<area shape="rect" id="Node000008" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1SecondsPrecisionCandidate.html" title=" " alt="" coords="363,421,672,466"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="191,267,266,339,313,376,364,407,393,421,388,421,361,411,310,380,262,343,190,272"/>
+</map>

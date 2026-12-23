@@ -1,0 +1,9 @@
+<map id="com.teragrep.cfe_16.event.time.candidates.NanosPrecisionCandidate" name="com.teragrep.cfe_16.event.time.candidates.NanosPrecisionCandidate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="742,40,1052,85"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1HECTimestampCandidate.html" title="Checks if the given timestamp string matches the format expected by the HECTimestampCandidate object." alt="" coords="271,5,580,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="595,37,745,51,739,51,595,43"/>
+<area shape="rect" id="Node000003" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1Instantiable.html" title="Provides an Instant if applicable." alt="" coords="308,75,543,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="558,87,718,77,739,78,745,77,719,82,559,93"/>
+<area shape="rect" id="Node000004" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1Stubable.html" title=" " alt="" coords="5,83,222,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="237,94,311,97,306,97,237,100"/>
+</map>
