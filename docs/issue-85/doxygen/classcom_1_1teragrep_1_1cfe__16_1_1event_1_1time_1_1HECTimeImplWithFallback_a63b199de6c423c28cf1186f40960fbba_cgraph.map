@@ -1,0 +1,7 @@
+<map id="com.teragrep.cfe_16.event.time.HECTimeImplWithFallback.toEpochMilli" name="com.teragrep.cfe_16.event.time.HECTimeImplWithFallback.toEpochMilli">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,28,283,72"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1Stubable.html#a8e854db1814eeb807cd9049776c33923" title=" " alt="" coords="331,5,591,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="283,34,318,33,313,34,284,39"/>
+<area shape="rect" id="Node000003" href="$interfacecom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTime.html#a4a170bef09621d5c6a4cde4d7cecbf58" title=" " alt="" coords="344,57,578,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="283,60,331,67,326,67,283,65"/>
+</map>

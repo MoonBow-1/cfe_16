@@ -1,0 +1,23 @@
+<map id="com.teragrep.cfe_16.Stubable.isStub" name="com.teragrep.cfe_16.Stubable.isStub">
+<area shape="rect" id="Node000001" title=" " alt="" coords="946,222,1207,250"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1HeaderInfo.html#a75b003348c0432bd23b5d10615237da1" title=" " alt="" coords="630,40,856,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1048,210,984,155,942,125,897,99,856,84,856,79,899,95,945,120,987,151,1054,211"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImplWithFallback.html#aa844500a1266b852374f60ce4ea389db" title=" " alt="" coords="617,109,868,154"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1027,215,967,193,898,169,856,157,856,152,899,164,969,188,1032,216"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImplWithFallback.html#a03762cdc90d1fb05f74825b0c65cd358" title=" " alt="" coords="622,179,863,223"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="928,221,863,216,863,211,934,220"/>
+<area shape="rect" id="Node000007" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImpl.html#a7ed274532c9e06a95af261e4ae8b7a42" title=" " alt="" coords="626,248,860,293"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="928,251,861,261,860,256,933,250"/>
+<area shape="rect" id="Node000010" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImplWithFallback.html#a63b199de6c423c28cf1186f40960fbba" title=" " alt="" coords="604,317,881,362"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1032,255,969,283,899,308,856,319,855,314,898,302,967,278,1027,257"/>
+<area shape="rect" id="Node000011" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1candidates_1_1HECTimestampCandidateImpl.html#ae6f5405e59dade88223b0b6c2ecebaae" title=" " alt="" coords="587,387,898,431"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1054,259,987,320,945,351,899,377,869,389,868,384,897,372,942,346,984,316,1049,261"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1HECRecordImpl.html#a2b20985bf3b6d50b0e4dfdc8fe82e494" title=" " alt="" coords="288,5,539,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="611,50,540,44,539,38,616,48"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1teragrep_1_1cfe__16_1_1bo_1_1HECRecordImpl.html#a1fd269557595f8943fbc3eaf6ece40b0" title=" " alt="" coords="288,75,539,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="611,77,540,86,539,81,616,75"/>
+<area shape="rect" id="Node000008" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImpl.html#a3d48939f8db40d14b305657faccb87b8" title=" " alt="" coords="296,248,530,293"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="607,271,531,273,531,268,613,270"/>
+<area shape="rect" id="Node000009" href="$classcom_1_1teragrep_1_1cfe__16_1_1event_1_1time_1_1HECTimeImpl.html#aac5ec97ff31aa1d37496e1a21683b616" title=" " alt="" coords="5,248,240,293"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="278,271,241,273,240,268,283,269"/>
+</map>
